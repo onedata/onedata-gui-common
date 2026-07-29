@@ -89,6 +89,11 @@ $collapse-transition-vertical: $width-collapse-transition, transition-linear(pad
   --onedata-logo-height: 35px;
   --onedata-logo-margin-bottom: 39px;
 
+  --link-color-h: #{$color-one-mint-h};
+  --link-color-s: #{$color-one-mint-s};
+  --link-color-l: #{$color-one-mint-l};
+  --link-color: hsl(var(--link-color-h), var(--link-color-s), var(--link-color-l));
+
   // Pill button
   --one-pill-button-border-width: 2px;
   --one-pill-button-line-height: 24px;

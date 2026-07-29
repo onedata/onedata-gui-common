@@ -455,7 +455,7 @@ a, [href] {
 
 a,
 .link {
-  color: $color-one-mint;
+  color: var(--link-color);
   &.fake-text {
     color: $main-text-color;
     text-decoration: none;
@@ -463,13 +463,13 @@ a,
     pointer-events: none;
   }
   &:hover {
-    color: darken($color-one-mint, 20%);
+    color: darken-custom(link-color, 20%);
   }
   &.black {
     color: $main-text-color;
     text-decoration: underline;
     &:hover {
-      color: darken($color-one-mint, 20%);
+      color: darken-custom(link-color, 20%);
     }
   }
   &.azure {
