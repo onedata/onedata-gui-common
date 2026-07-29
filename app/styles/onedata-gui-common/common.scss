@@ -480,6 +480,7 @@ a,
   }
   &.navy {
     color: hsl(220deg 40% 50%);
+    text-decoration: underline;
     &:hover {
       color: hsl(220deg 40% 30%);
     }
