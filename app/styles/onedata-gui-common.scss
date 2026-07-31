@@ -94,6 +94,10 @@ $collapse-transition-vertical: $width-collapse-transition, transition-linear(pad
   --link-color-l: #{$color-one-mint-l};
   --link-color: hsl(var(--link-color-h), var(--link-color-s), var(--link-color-l));
 
+  --border-radius-base: 4px;
+  --border-radius-large: 6px;
+  --border-radius-small: 3px;
+
   // Pill button
   --one-pill-button-border-width: 2px;
   --one-pill-button-line-height: 24px;
