@@ -138,4 +138,9 @@ $color-one-blue-gray: hsl($color-one-blue-gray-h, $color-one-blue-gray-s, $color
   --color-nav-tabs: hsl(var(--color-nav-tabs-h), var(--color-nav-tabs-s), var(--color-nav-tabs-l));
 
   --color-nav-tabs-hover: lighten-custom(color-nav-tabs, 25%);
+
+  --toggle-bg-color-checked-h: #{$color-one-mint-h};
+  --toggle-bg-color-checked-s: #{$color-one-mint-s};
+  --toggle-bg-color-checked-l: #{$color-one-mint-l};
+  --toggle-bg-color-checked: hsl($color-one-mint-h, $color-one-mint-s, $color-one-mint-l);
 }
