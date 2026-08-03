@@ -143,4 +143,9 @@ $color-one-blue-gray: hsl($color-one-blue-gray-h, $color-one-blue-gray-s, $color
   --toggle-bg-color-checked-s: #{$color-one-mint-s};
   --toggle-bg-color-checked-l: #{$color-one-mint-l};
   --toggle-bg-color-checked: hsl($color-one-mint-h, $color-one-mint-s, $color-one-mint-l);
+
+  --one-checkbox-color-h: #{$color-one-mint-h};
+  --one-checkbox-color-s: #{$color-one-mint-s};
+  --one-checkbox-color-l: #{$color-one-mint-l};
+  --one-checkbox-color: hsl(var(--one-checkbox-color-h), var(--one-checkbox-color-s), var(--one-checkbox-color-l));
 }
