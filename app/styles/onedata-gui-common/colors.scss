@@ -95,6 +95,11 @@ $color-provider-online: $color-one-mint;
 $color-provider-offline: $color-one-red;
 $color-provider-mixed: $color-one-yellow;
 
+$color-one-blue-gray-h: 219;
+$color-one-blue-gray-s: 30%;
+$color-one-blue-gray-l: 41%;
+$color-one-blue-gray: hsl($color-one-blue-gray-h, $color-one-blue-gray-s, $color-one-blue-gray-l);
+
 
 :root {
   --var-color-inactive-amount-custom: 15%;
@@ -126,4 +131,11 @@ $color-provider-mixed: $color-one-yellow;
   --sidebar-upload-color: hsl(var(--sidebar-upload-color-h), var(--sidebar-upload-color-s), var(--sidebar-upload-color-l));
   --sidebar-secondary-color: hsl(var(--sidebar-secondary-color-h), var(--sidebar-secondary-color-s), var(--sidebar-secondary-color-l));
   --sidebar-secondary-text-color: #{$color-one-white};
+
+  --color-nav-tabs-h: #{$color-one-blue-gray-h};
+  --color-nav-tabs-s: #{$color-one-blue-gray-s};
+  --color-nav-tabs-l: #{$color-one-blue-gray-l};
+  --color-nav-tabs: hsl(var(--color-nav-tabs-h), var(--color-nav-tabs-s), var(--color-nav-tabs-l));
+
+  --color-nav-tabs-hover: lighten-custom(color-nav-tabs, 25%);
 }
