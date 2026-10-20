@@ -485,7 +485,7 @@ $form-component-view-margin: $padding-base-vertical;
 
     &.ember-power-select-trigger--active {
       @include box-shadow($control-box-shadow-focus);
-      border: $ember-power-select-border-width solid $input-border-focus;
+      border: $ember-power-select-border-width solid var(--input-border-focus);
     }
   }
 

@@ -1011,4 +1011,6 @@ $hr-border:                   $gray-lighter !default;
   --btn-danger-border-color-s: var(--btn-danger-bg-s);
   --btn-danger-border-color-l: var(--btn-danger-bg-l);
   --btn-danger-border-color: hsl(var(--btn-danger-border-color-h), var(--btn-danger-border-color-s), var(--btn-danger-border-color-l));
+
+  --input-border-focus: #{$brand-primary};
 }

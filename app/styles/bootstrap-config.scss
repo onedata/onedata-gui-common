@@ -118,6 +118,7 @@ label {
   @include box-shadow($control-box-shadow);
   &:focus {
     @include box-shadow($control-box-shadow-focus);
+    border-color: var(--input-border-focus);
   }
   &[disabled] {
     @include box-shadow(none);
