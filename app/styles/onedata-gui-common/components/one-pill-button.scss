@@ -9,6 +9,7 @@
     align-items: center;
     border-radius: $border-radius-large;
     height: var(--one-pill-button-height);
+    overflow: hidden;
   }
 
   .button-text {
