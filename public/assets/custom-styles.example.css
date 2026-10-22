@@ -3,6 +3,7 @@
   --color-eosc-pacific-cyan-h: 186;
   --color-eosc-pacific-cyan-s: 56%;
   --color-eosc-pacific-cyan-l: 33%;
+  --color-eosc-pacific-cyan: hsl(var(--color-eosc-pacific-cyan-h), var(--color-eosc-pacific-cyan-s), var(--color-eosc-pacific-cyan-l));
 
   --color-eosc-pacific-cyan-lighter-h: var(--color-eosc-pacific-cyan-h);
   --color-eosc-pacific-cyan-lighter-s: 84%;
@@ -64,6 +65,31 @@
   --onedata-logo-height: 40px;
   --onedata-logo-margin-bottom: 24px;
 
+  /* Links */
+  --link-color-h: var(--color-eosc-pacific-cyan-h);
+  --link-color-s: var(--color-eosc-pacific-cyan-s);
+  --link-color-l: var(--color-eosc-pacific-cyan-l);
+
+  /* Border radius */
+  --border-radius-base: 8px;
+  --border-radius-large: 12px;
+  --border-radius-small: 6px;
+
+  /* Navigation tabs */
+  --color-nav-tabs-h: var(--color-eosc-pacific-cyan-h);
+  --color-nav-tabs-s: var(--color-eosc-pacific-cyan-s);
+  --color-nav-tabs-l: var(--color-eosc-pacific-cyan-l);
+
+  --color-nav-tabs-hover: var(--color-eosc-pacific-cyan-darker);
+
+  --toggle-bg-color-checked-h: var(--color-eosc-pacific-cyan-h);
+  --toggle-bg-color-checked-s: var(--color-eosc-pacific-cyan-s);
+  --toggle-bg-color-checked-l: var(--color-eosc-pacific-cyan-l);
+
+  --one-checkbox-color-h: var(--color-eosc-pacific-cyan-h);
+  --one-checkbox-color-s: var(--color-eosc-pacific-cyan-s);
+  --one-checkbox-color-l: var(--color-eosc-pacific-cyan-l);
+
   /* Buttons */
   /* primary colors */
   --btn-primary-fg-h: var(--color-eosc-white-h);
@@ -114,6 +140,14 @@
   --one-pill-button-default-fg-s: var(--btn-primary-color-s);
   --one-pill-button-default-fg-l: var(--btn-primary-color-l);
   --one-pill-button-default-fg: hsl(var(--one-pill-button-default-fg-h), var(--one-pill-button-default-fg-s), var(--one-pill-button-default-fg-l));
+
+  /* Tags Input Button */
+  --one-tags-input-button-color-h: var(--color-eosc-pacific-cyan-h);
+  --one-tags-input-button-color-s: var(--color-eosc-pacific-cyan-s);
+  --one-tags-input-button-color-l: var(--color-eosc-pacific-cyan-l);
+
+  /* Input border focus */
+  --input-border-focus: var(--color-eosc-pacific-cyan);
 }
 
 /* Styles for logo */
@@ -232,4 +266,12 @@
 
 .btn-tooltip-container:active {
   box-shadow: none;
+}
+
+a:hover, .one-tile.one-tile-link:hover .more-link {
+  color: hsl(var(--link-color-h), var(--link-color-s), calc(var(--link-color-l) - 5%));
+}
+
+.linked-account .login-icon-box.add {
+  color: var(--btn-primary-bg);
 }
