@@ -472,12 +472,6 @@ a,
       color: darken-custom(link-color, 20%);
     }
   }
-  &.azure {
-    color: $color-one-azure;
-    &:hover {
-      color: darken($color-one-azure, 20%);
-    }
-  }
   &.navy {
     color: hsl(220deg 40% 50%);
     text-decoration: underline;
@@ -486,11 +480,12 @@ a,
     }
   }
 
-  // Note: use only one underline class at once: underlined or text-underlined
-
   // Underline that works for the whole line, no matter if it is text or icon
   // it has a major drawback: only a single line is underlined.
   &.underlined {
+    &.navy {
+      text-decoration: none;
+    }
     position: relative;
     &::after {
       content: '';
@@ -501,10 +496,6 @@ a,
       border-bottom: 1px solid;
       opacity: 0.8;
     }
-  }
-  // Regular underline that works only for regular text, but it underlines multiple lines.
-  &.text-underlined {
-    text-decoration: underline;
   }
 }
 

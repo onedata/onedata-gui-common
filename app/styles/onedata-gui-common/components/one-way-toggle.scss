@@ -44,11 +44,17 @@ $toggle-icon-size: 1.24em;
   &.disabled {
     .one-way-toggle-track {
       background-color: hsl(
-        var(--#{$base-color}-h), calc(var(--#{$base-color}-s) - $toggle-disabled-desaturation), var(--#{$base-color}-l));
+        var(--#{$base-color}-h),
+        calc(var(--#{$base-color}-s) - $toggle-disabled-desaturation),
+        var(--#{$base-color}-l)
+      );
     }
     .one-way-toggle-thumb .thumb-icon {
       color: hsl(
-        var(--#{$thumb-color}-h), calc(var(--#{$thumb-color}-s) - $toggle-disabled-desaturation), var(--#{$thumb-color}-l));
+        var(--#{$thumb-color}-h),
+        calc(var(--#{$thumb-color}-s) - $toggle-disabled-desaturation),
+        var(--#{$thumb-color}-l)
+      );
     }
   }
 }

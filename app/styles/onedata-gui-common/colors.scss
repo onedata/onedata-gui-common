@@ -153,4 +153,9 @@ $color-one-blue-gray: hsl($color-one-blue-gray-h, $color-one-blue-gray-s, $color
   --one-tags-input-button-color-s: #{$color-one-mint-s};
   --one-tags-input-button-color-l: #{$color-one-mint-l};
   --one-tags-input-button-color: hsl(var(--one-tags-input-button-color-h), var(--one-tags-input-button-color-s), var(--one-tags-input-button-color-l));
+
+  --link-color-h: #{$color-one-mint-h};
+  --link-color-s: #{$color-one-mint-s};
+  --link-color-l: #{$color-one-mint-l};
+  --link-color: hsl(var(--link-color-h), var(--link-color-s), var(--link-color-l));
 }
