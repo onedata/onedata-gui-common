@@ -455,7 +455,7 @@ a, [href] {
 
 a,
 .link {
-  color: var(--link-color);
+  color: var(--action-link-color);
   &.fake-text {
     color: $main-text-color;
     text-decoration: none;
@@ -463,27 +463,36 @@ a,
     pointer-events: none;
   }
   &:hover {
-    color: var(--link-hover-color);
+    color: var(--action-link-hover-color);
   }
   &.black {
     color: $main-text-color;
     text-decoration: underline;
     &:hover {
-      color: var(--link-hover-color);
+      color: var(--action-link-hover-color);
     }
   }
-  &.navy {
-    color: hsl(220deg 40% 50%);
+  &.navigation-link {
+    color: var(--navigation-link-color);
     text-decoration: underline;
     &:hover {
-      color: hsl(220deg 40% 30%);
+      color: var(--navigation-link-hover-color);
+    }
+    &.with-icon {
+      text-decoration: none;
+      * {
+        text-decoration: underline;
+      }
+      .one-icon {
+        text-decoration: none;
+      }
     }
   }
 
   // Underline that works for the whole line, no matter if it is text or icon
   // it has a major drawback: only a single line is underlined.
   &.underlined {
-    &.navy {
+    &.navigation-link {
       text-decoration: none;
     }
     position: relative;

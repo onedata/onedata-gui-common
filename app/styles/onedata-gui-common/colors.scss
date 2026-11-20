@@ -117,11 +117,17 @@ $color-one-blue-gray: hsl($color-one-blue-gray-h, $color-one-blue-gray-s, $color
   --sidebar-upload-color-s: #{$color-one-mint-s};
   --sidebar-upload-color-l: #{$color-one-mint-l};
 
-  --link-color-h: #{$color-one-mint-h};
-  --link-color-s: #{$color-one-mint-s};
-  --link-color-l: #{$color-one-mint-l};
-  --link-color: hsl(var(--link-color-h), var(--link-color-s), calc(var(--link-color-l)));
-  --link-hover-color: #{darken-custom(link-color, 20%)};
+  --action-link-color-h: #{$color-one-mint-h};
+  --action-link-color-s: #{$color-one-mint-s};
+  --action-link-color-l: #{$color-one-mint-l};
+  --action-link-color: hsl(var(--action-link-color-h), var(--action-link-color-s), var(--action-link-color-l));
+  --action-link-hover-color: #{darken-custom(action-link-color, 20%)};
+
+  --navigation-link-color-h: 220deg;
+  --navigation-link-color-s: 40%;
+  --navigation-link-color-l: 50%;
+  --navigation-link-color: hsl(var(--navigation-link-color-h), var(--navigation-link-color-s), var(--navigation-link-color-l));
+  --navigation-link-hover-color: #{darken-custom(navigation-link-color, 20%)};
 
   --selected-light-background: #{$color-one-light-blue};
   --selected-light-background-disabled: #{$color-one-light-gray};
@@ -155,8 +161,4 @@ $color-one-blue-gray: hsl($color-one-blue-gray-h, $color-one-blue-gray-s, $color
   --one-tags-input-button-color-l: #{$color-one-mint-l};
   --one-tags-input-button-color: hsl(var(--one-tags-input-button-color-h), var(--one-tags-input-button-color-s), var(--one-tags-input-button-color-l));
 
-  --link-color-h: #{$color-one-mint-h};
-  --link-color-s: #{$color-one-mint-s};
-  --link-color-l: #{$color-one-mint-l};
-  --link-color: hsl(var(--link-color-h), var(--link-color-s), var(--link-color-l));
 }

@@ -66,9 +66,14 @@
   --onedata-logo-margin-bottom: 24px;
 
   /* Links */
-  --link-color-h: var(--color-eosc-pacific-cyan-h);
-  --link-color-s: var(--color-eosc-pacific-cyan-s);
-  --link-color-l: var(--color-eosc-pacific-cyan-l);
+  --action-link-color-h: var(--color-eosc-pacific-cyan-lighter-h);
+  --action-link-color-s: var(--color-eosc-pacific-cyan-lighter-s);
+  --action-link-color-l: var(--color-eosc-pacific-cyan-lighter-l);
+  --action-link-hover-color: hsl(var(--action-link-color-h), var(--action-link-color-s), calc(var(--action-link-color-l) - 5%));
+
+  --navigation-link-color-h: var(--action-link-color-h);
+  --navigation-link-color-s: var(--action-link-color-s);
+  --navigation-link-color-l: var(--action-link-color-l);
 
   /* Border radius */
   --border-radius-base: 8px;
@@ -266,10 +271,6 @@
 
 .btn-tooltip-container:active {
   box-shadow: none;
-}
-
-a:hover, .one-tile.one-tile-link:hover .more-link {
-  color: hsl(var(--link-color-h), var(--link-color-s), calc(var(--link-color-l) - 5%));
 }
 
 .linked-account .login-icon-box.add {
