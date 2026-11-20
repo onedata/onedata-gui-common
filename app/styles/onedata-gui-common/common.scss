@@ -463,13 +463,13 @@ a,
     pointer-events: none;
   }
   &:hover {
-    color: darken-custom(link-color, 20%);
+    color: var(--link-hover-color);
   }
   &.black {
     color: $main-text-color;
     text-decoration: underline;
     &:hover {
-      color: darken-custom(link-color, 20%);
+      color: var(--link-hover-color);
     }
   }
   &.navy {

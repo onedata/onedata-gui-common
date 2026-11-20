@@ -117,10 +117,11 @@ $color-one-blue-gray: hsl($color-one-blue-gray-h, $color-one-blue-gray-s, $color
   --sidebar-upload-color-s: #{$color-one-mint-s};
   --sidebar-upload-color-l: #{$color-one-mint-l};
 
-  --onedata-link-color: #{$color-one-mint};
-  --onedata-link-color-h: #{$color-one-mint-h};
-  --onedata-link-color-s: #{$color-one-mint-s};
-  --onedata-link-color-l: #{$color-one-mint-l};
+  --link-color-h: #{$color-one-mint-h};
+  --link-color-s: #{$color-one-mint-s};
+  --link-color-l: #{$color-one-mint-l};
+  --link-color: hsl(var(--link-color-h), var(--link-color-s), calc(var(--link-color-l)));
+  --link-hover-color: #{darken-custom(link-color, 20%)};
 
   --selected-light-background: #{$color-one-light-blue};
   --selected-light-background-disabled: #{$color-one-light-gray};
