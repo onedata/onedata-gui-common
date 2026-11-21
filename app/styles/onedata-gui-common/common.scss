@@ -456,22 +456,23 @@ a, [href] {
 a,
 .link {
   color: var(--action-link-color);
-  &.fake-text {
-    color: $main-text-color;
-    text-decoration: none;
-    cursor: default;
-    pointer-events: none;
-  }
   &:hover {
     color: var(--action-link-hover-color);
   }
-  &.black {
+
+  // Use this class when action or navigation link styles are not matching the rest of
+  // layout.
+  &.text-colored-link {
     color: $main-text-color;
     text-decoration: underline;
     &:hover {
       color: var(--action-link-hover-color);
     }
   }
+
+  // Use this class for links to other views and external URLs. Sometimes it is used also
+  // for actions for historical reasons, but please avoid using for actions it in new
+  // code.
   &.navigation-link {
     color: var(--navigation-link-color);
     text-decoration: underline;
@@ -487,6 +488,14 @@ a,
         text-decoration: none;
       }
     }
+  }
+
+  // A special class, making a link look like text and disables pointer interaction.
+  &.fake-text {
+    color: $main-text-color;
+    text-decoration: none;
+    cursor: default;
+    pointer-events: none;
   }
 
   // Underline that works for the whole line, no matter if it is text or icon
