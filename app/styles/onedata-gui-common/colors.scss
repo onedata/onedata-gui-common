@@ -156,9 +156,9 @@ $color-one-blue-gray: hsl($color-one-blue-gray-h, $color-one-blue-gray-s, $color
   --one-checkbox-color-l: #{$color-one-mint-l};
   --one-checkbox-color: hsl(var(--one-checkbox-color-h), var(--one-checkbox-color-s), var(--one-checkbox-color-l));
 
-  --one-tags-input-button-color-h: #{$color-one-mint-h};
-  --one-tags-input-button-color-s: #{$color-one-mint-s};
-  --one-tags-input-button-color-l: #{$color-one-mint-l};
+  --one-tags-input-button-color-h: #{$color-one-blue-gray-h};
+  --one-tags-input-button-color-s: #{$color-one-blue-gray-s};
+  --one-tags-input-button-color-l: #{$color-one-blue-gray-l};
   --one-tags-input-button-color: hsl(var(--one-tags-input-button-color-h), var(--one-tags-input-button-color-s), var(--one-tags-input-button-color-l));
 
 }
