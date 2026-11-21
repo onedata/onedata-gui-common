@@ -69,7 +69,7 @@
       @include button-variant(var(--one-pill-button-default-fg), one-pill-button-default-bg, one-pill-button-default-border-color);
 
       .icon-dot {
-        background-color: $color-one-white;
+        background-color: var(--one-pill-button-default-fg);
       }
     }
   }
