@@ -6,8 +6,7 @@
       {{#if linkName}}
         {{linkName}}
       {{/if}}
-      {{tt this "documentation"}}
-    {{/if}}
-  </a>
+      {{!-- must end in single line without whitespaces for Firefox --}}
+      {{tt this "documentation"}}{{/if}}</a>
 {{!-- NOTE: do not add any whitespace after below line to avoid spaces after text --}}
 {{tt this "more"}}{{#if isSentencePart}}){{else}}.{{/if}}
