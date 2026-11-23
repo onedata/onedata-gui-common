@@ -10,6 +10,8 @@ export default Component.extend({
     'link',
   ]),
 
+  buttonGroupValue: 'first',
+
   actions: {
     clickAction() {
       console.log('Button clicked');

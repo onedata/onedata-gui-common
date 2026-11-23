@@ -243,7 +243,9 @@ label {
     }
   }
   .btn {
-    @include box-shadow(none);
+    &:not(:focus-visible) {
+      @include box-shadow(none);
+    }
     border-color: $color-one-default;
     border-width: 1px;
     & + .btn {
@@ -254,8 +256,6 @@ label {
         background-color: $color-one-white;
         color: $main-text-color;
         border-color: $main-border-color;
-        &:focus,
-        &.focus,
         &:hover,
         &:active {
           background-color: lighten($color-one-default, 50%);
@@ -263,8 +263,6 @@ label {
       }
       &.active {
         background-color: $color-one-default;
-        &:focus,
-        &.focus,
         &:hover,
         &:active {
           background-color: darken($color-one-default, 7%);

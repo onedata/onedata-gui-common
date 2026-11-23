@@ -17,3 +17,14 @@
 
   {{/each}}
 {{/each}}
+
+<h2>Button group</h2>
+<BsButtonGroup
+  @type="radio"
+  @value={{this.buttonGroupValue}}
+  @onChange={{action (mut this.buttonGroupValue)}}
+  as |bg|
+>
+  <bg.button @type="default" @value="first">First</bg.button>
+  <bg.button @type="default" @value="second">Second</bg.button>
+</BsButtonGroup>
