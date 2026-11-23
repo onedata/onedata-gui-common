@@ -69,27 +69,20 @@
   --action-link-color-h: var(--color-eosc-pacific-cyan-lighter-h);
   --action-link-color-s: var(--color-eosc-pacific-cyan-lighter-s);
   --action-link-color-l: var(--color-eosc-pacific-cyan-lighter-l);
-  --action-link-hover-color: hsl(var(--action-link-color-h), var(--action-link-color-s), calc(var(--action-link-color-l) - 5%));
 
   --navigation-link-color-h: var(--action-link-color-h);
   --navigation-link-color-s: var(--action-link-color-s);
   --navigation-link-color-l: var(--action-link-color-l);
 
-  /* Border radius */
+  /* Generic border radius */
   --border-radius-base: 8px;
   --border-radius-large: 12px;
   --border-radius-small: 6px;
-  --btn-border-radius-base: 64px;
-  --btn-border-radius-large: 64px;
-  --btn-border-radius-small: 64px;
-  --btn-border-width: 1px;
 
   /* Navigation tabs */
   --color-nav-tabs-h: var(--color-eosc-pacific-cyan-h);
   --color-nav-tabs-s: var(--color-eosc-pacific-cyan-s);
   --color-nav-tabs-l: var(--color-eosc-pacific-cyan-l);
-
-  --color-nav-tabs-hover: var(--color-eosc-pacific-cyan-darker);
 
   --toggle-bg-color-checked-h: var(--color-eosc-pacific-cyan-h);
   --toggle-bg-color-checked-s: var(--color-eosc-pacific-cyan-s);
@@ -100,6 +93,13 @@
   --one-checkbox-color-l: var(--color-eosc-pacific-cyan-l);
 
   /* Buttons */
+
+  /* shape */
+  --btn-border-width: 1px;
+  --btn-border-radius-base: 64px;
+  --btn-border-radius-large: 64px;
+  --btn-border-radius-small: 16px;
+
   /* primary colors */
   --btn-primary-fg-h: var(--color-eosc-white-h);
   --btn-primary-fg-s: var(--color-eosc-white-s);
@@ -145,9 +145,9 @@
   --one-pill-button-default-bg-l: var(--btn-primary-bg-l);
   --one-pill-button-default-bg: hsl(var(--one-pill-button-default-bg-h), var(--one-pill-button-default-bg-s), var(--one-pill-button-default-bg-l));
 
-  --one-pill-button-default-fg-h: var(--btn-primary-color-h);
-  --one-pill-button-default-fg-s: var(--btn-primary-color-s);
-  --one-pill-button-default-fg-l: var(--btn-primary-color-l);
+  --one-pill-button-default-fg-h: var(--btn-primary-fg-h);
+  --one-pill-button-default-fg-s: var(--btn-primary-fg-s);
+  --one-pill-button-default-fg-l: var(--btn-primary-fg-l);
   --one-pill-button-default-fg: hsl(var(--one-pill-button-default-fg-h), var(--one-pill-button-default-fg-s), var(--one-pill-button-default-fg-l));
 
   /* Tags Input Button */
@@ -257,11 +257,11 @@
   color: var(--btn-primary-fg);
 }
 
-.btn-group .btn.btn-default:is(:hover, :focus, :not(.active):hover) {
+.btn-group .btn.btn-default:is(:hover, :not(.active):focus) {
   background-color: var(--color-eosc-light-blue);
 }
 
-.btn-group .btn.btn-default.active:focus,
+.btn-group .btn.btn-default.active:focus-visible,
 .btn-group .btn.btn-default.active:hover {
   background-color: var(--color-eosc-pacific-cyan-darker);
   border-color: var(--color-eosc-pacific-cyan-darker);
@@ -269,8 +269,4 @@
 
 .btn-tooltip-container:active {
   box-shadow: none;
-}
-
-.linked-account .login-icon-box.add {
-  color: var(--btn-primary-bg);
 }
