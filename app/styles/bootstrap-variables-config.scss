@@ -198,12 +198,9 @@ $btn-danger-border:              var(--btn-danger-border-color, #{$btn-danger-bg
 $btn-link-disabled-color:        $gray-light !default;
 
 // Allows for customizing button radius independently from global border radius
-$btn-border-radius-base:         $border-radius-base !default;
-$btn-border-radius-base:         $border-radius-base;
-$btn-border-radius-large:        $border-radius-large !default;
-$btn-border-radius-large:        $border-radius-large;
-$btn-border-radius-small:        $border-radius-small !default;
-$btn-border-radius-small:        $border-radius-small;
+$btn-border-radius-base:         var(--btn-border-radius-base);
+$btn-border-radius-large:        var(--btn-border-radius-large);
+$btn-border-radius-small:        var(--btn-border-radius-small);
 
 
 //== Forms
@@ -948,6 +945,11 @@ $hr-border:                   $gray-lighter !default;
 
 
 :root {
+  --btn-border-width: 2px;
+  --btn-border-radius-base: var(--border-radius-base);
+  --btn-border-radius-large: var(--border-radius-large);
+  --btn-border-radius-small: var(--border-radius-small);
+
   // default color
   --btn-default-fg-h: #{$color-one-white-h};
   --btn-default-fg-s: #{$color-one-white-s};

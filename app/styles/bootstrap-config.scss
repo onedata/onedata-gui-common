@@ -144,7 +144,7 @@ label {
   }
 }
 .btn {
-  border-width: 2px;
+  border-width: var(--btn-border-width);
   position: relative;
   padding: $padding-base-vertical $padding-base-horizontal * 2;
   @include font-semibold();
