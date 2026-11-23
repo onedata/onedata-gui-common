@@ -1,4 +1,5 @@
 <OneWayToggle @checked={{disabled}} @update={{action (mut disabled)}} /> disabled
+<OneWayToggle @checked={{isAsync}} @update={{action (mut isAsync)}} /> async
 <OneWayToggle @checked={{isPending}} @update={{action (mut isPending)}} /> isPending
 
 {{#each (array undefined "sm" "lg") as |size|}}
