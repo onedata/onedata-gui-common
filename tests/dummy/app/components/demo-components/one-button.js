@@ -16,12 +16,17 @@ export default Component.extend({
 
   buttonGroupValue: 'first',
 
+  isBtnGroupSmall: false,
+
   actions: {
     clickAction() {
       console.log('Button clicked');
       if (this.isAsync) {
         return new Promise((resolve) => setTimeout(resolve, 2000));
       }
+    },
+    toggleBtnGroupSmall(value) {
+      this.set('isBtnGroupSmall', value);
     },
   },
 });
