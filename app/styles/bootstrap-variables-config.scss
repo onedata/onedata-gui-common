@@ -126,9 +126,9 @@ $padding-xs-horizontal:     6px;
 $line-height-large:         1.3333333 !default; // extra decimals for Win 8.1 Chrome
 $line-height-small:         1.5 !default;
 
-$border-radius-base:        4px !default;
-$border-radius-large:       6px !default;
-$border-radius-small:       3px !default;
+$border-radius-base:        var(--border-radius-base);
+$border-radius-large:       var(--border-radius-large);
+$border-radius-small:       var(--border-radius-small);
 
 //** Global color for active items (e.g., navs or dropdowns).
 $component-active-color:    #fff !default;
@@ -170,8 +170,8 @@ $table-border-color:            #ddd !default;
 $btn-font-weight:                normal !default;
 
 $btn-default-color:              var(--btn-default-fg);
-$btn-default-bg:                 btn-default-bg;
-$btn-default-border:             btn-default-border-color;
+$btn-default-bg:                 var(--btn-default-bg);
+$btn-default-border:             var(--btn-default-border-color);
 
 $btn-primary-color:              var(--btn-primary-fg, #{$color-one-white});
 $btn-primary-bg:                 var(--btn-primary-bg, #{$brand-primary});
@@ -182,10 +182,10 @@ $btn-success-color:              #fff !default;
 $btn-success-bg:                 $brand-success !default;
 $btn-success-border:             $btn-success-bg;
 
-// TODO: VFS-13750 Remove btn-info class
-$btn-info-color:                 var(--btn-info-fg, #{$color-one-white});
-$btn-info-bg:                    var(--btn-info-bg, #{$color-one-info});
-$btn-info-border:                var(--btn-info-border-color, #{$color-one-info});
+// should not be used, use default color instead
+$btn-info-color:                 #fff !default;
+$btn-info-bg:                    $brand-info !default;
+$btn-info-border:                darken($btn-info-bg, 5%) !default;
 
 $btn-warning-color:              var(--btn-warning-fg, #fff);
 $btn-warning-bg:                 var(--btn-warning-bg, #{$brand-warning});
@@ -198,12 +198,9 @@ $btn-danger-border:              var(--btn-danger-border-color, #{$btn-danger-bg
 $btn-link-disabled-color:        $gray-light !default;
 
 // Allows for customizing button radius independently from global border radius
-$btn-border-radius-base:         $border-radius-base !default;
-$btn-border-radius-base:         $border-radius-base;
-$btn-border-radius-large:        $border-radius-large !default;
-$btn-border-radius-large:        $border-radius-large;
-$btn-border-radius-small:        $border-radius-small !default;
-$btn-border-radius-small:        $border-radius-small;
+$btn-border-radius-base:         var(--btn-border-radius-base);
+$btn-border-radius-large:        var(--btn-border-radius-large);
+$btn-border-radius-small:        var(--btn-border-radius-small);
 
 
 //== Forms
@@ -948,6 +945,11 @@ $hr-border:                   $gray-lighter !default;
 
 
 :root {
+  --btn-border-width: 2px;
+  --btn-border-radius-base: var(--border-radius-base);
+  --btn-border-radius-large: var(--border-radius-large);
+  --btn-border-radius-small: var(--border-radius-small);
+
   // default color
   --btn-default-fg-h: #{$color-one-white-h};
   --btn-default-fg-s: #{$color-one-white-s};
@@ -980,22 +982,6 @@ $hr-border:                   $gray-lighter !default;
   --btn-primary-border-color-l: var(--btn-primary-bg-l);
   --btn-primary-border-color: hsl(var(--btn-primary-border-color-h), var(--btn-primary-border-color-s), var(--btn-primary-border-color-l));
 
-  // info color
-  --btn-info-fg-h: #{$color-one-white-h};
-  --btn-info-fg-s: #{$color-one-white-s};
-  --btn-info-fg-l: #{$color-one-white-l};
-  --btn-info-fg: hsl(var(--btn-info-fg-h), var(--btn-info-fg-s), var(--btn-info-fg-l));
-
-  --btn-info-bg-h: #{$color-one-blue-gray-h};
-  --btn-info-bg-s: #{$color-one-blue-gray-s};
-  --btn-info-bg-l: #{$color-one-blue-gray-l};
-  --btn-info-bg: hsl(var(--btn-info-bg-h), var(--btn-info-bg-s), var(--btn-info-bg-l));
-
-  --btn-info-border-color-h: var(--btn-info-bg-h);
-  --btn-info-border-color-s: var(--btn-info-bg-s);
-  --btn-info-border-color-l: var(--btn-info-bg-l);
-  --btn-info-border-color: hsl(var(--btn-info-border-color-h), var(--btn-info-border-color-s), var(--btn-info-border-color-l));
-
   // warning color
   --btn-warning-fg-h: #{$color-one-white-h};
   --btn-warning-fg-s: #{$color-one-white-s};
@@ -1027,4 +1013,6 @@ $hr-border:                   $gray-lighter !default;
   --btn-danger-border-color-s: var(--btn-danger-bg-s);
   --btn-danger-border-color-l: var(--btn-danger-bg-l);
   --btn-danger-border-color: hsl(var(--btn-danger-border-color-h), var(--btn-danger-border-color-s), var(--btn-danger-border-color-l));
+
+  --input-border-focus: #{$brand-primary};
 }

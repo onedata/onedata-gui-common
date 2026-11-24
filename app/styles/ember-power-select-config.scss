@@ -116,7 +116,7 @@ $ember-power-select-option-small-padding: $ember-power-select-option-small-paddi
         @include box-shadow($control-box-shadow);
       }
       &.ember-power-select-trigger--active {
-        border-color: $input-border-focus;
+        border-color: var(--input-border-focus);
         @include box-shadow($control-box-shadow-focus);
         &[aria-expanded] {
           border-color: $input-border;
@@ -163,7 +163,7 @@ $ember-power-select-option-small-padding: $ember-power-select-option-small-paddi
 
   &.ember-power-select-trigger--active:not([aria-expanded]) {
     @include box-shadow($control-box-shadow-focus);
-    border: $ember-power-select-border-width solid $input-border-focus;
+    border: $ember-power-select-border-width solid var(--input-border-focus);
   }
 
   &.truncate {
@@ -340,7 +340,7 @@ $ember-power-select-option-small-padding: $ember-power-select-option-small-paddi
   border-radius: $input-border-radius;
   &:focus {
     outline: 0;
-    border: $ember-power-select-border-width solid $input-border-focus;
+    border: $ember-power-select-border-width solid var(--input-border-focus);
   }
 }
 

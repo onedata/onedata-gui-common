@@ -95,6 +95,11 @@ $color-provider-online: $color-one-mint;
 $color-provider-offline: $color-one-red;
 $color-provider-mixed: $color-one-yellow;
 
+$color-one-blue-gray-h: 219;
+$color-one-blue-gray-s: 30%;
+$color-one-blue-gray-l: 41%;
+$color-one-blue-gray: hsl($color-one-blue-gray-h, $color-one-blue-gray-s, $color-one-blue-gray-l);
+
 
 :root {
   --var-color-inactive-amount-custom: 15%;
@@ -112,10 +117,17 @@ $color-provider-mixed: $color-one-yellow;
   --sidebar-upload-color-s: #{$color-one-mint-s};
   --sidebar-upload-color-l: #{$color-one-mint-l};
 
-  --onedata-link-color: #{$color-one-mint};
-  --onedata-link-color-h: #{$color-one-mint-h};
-  --onedata-link-color-s: #{$color-one-mint-s};
-  --onedata-link-color-l: #{$color-one-mint-l};
+  --action-link-color-h: #{$color-one-mint-h};
+  --action-link-color-s: #{$color-one-mint-s};
+  --action-link-color-l: #{$color-one-mint-l};
+  --action-link-color: hsl(var(--action-link-color-h), var(--action-link-color-s), var(--action-link-color-l));
+  --action-link-hover-color: #{darken-custom(action-link-color, 20%)};
+
+  --navigation-link-color-h: 220deg;
+  --navigation-link-color-s: 40%;
+  --navigation-link-color-l: 50%;
+  --navigation-link-color: hsl(var(--navigation-link-color-h), var(--navigation-link-color-s), var(--navigation-link-color-l));
+  --navigation-link-hover-color: #{darken-custom(navigation-link-color, 20%)};
 
   --selected-light-background: #{$color-one-light-blue};
   --selected-light-background-disabled: #{$color-one-light-gray};
@@ -126,4 +138,27 @@ $color-provider-mixed: $color-one-yellow;
   --sidebar-upload-color: hsl(var(--sidebar-upload-color-h), var(--sidebar-upload-color-s), var(--sidebar-upload-color-l));
   --sidebar-secondary-color: hsl(var(--sidebar-secondary-color-h), var(--sidebar-secondary-color-s), var(--sidebar-secondary-color-l));
   --sidebar-secondary-text-color: #{$color-one-white};
+
+  --color-nav-tabs-h: #{$color-one-blue-gray-h};
+  --color-nav-tabs-s: #{$color-one-blue-gray-s};
+  --color-nav-tabs-l: #{$color-one-blue-gray-l};
+  --color-nav-tabs: hsl(var(--color-nav-tabs-h), var(--color-nav-tabs-s), var(--color-nav-tabs-l));
+
+  --color-nav-tabs-hover: #{lighten-custom(color-nav-tabs, 25%)};
+
+  --toggle-bg-color-checked-h: #{$color-one-mint-h};
+  --toggle-bg-color-checked-s: #{$color-one-mint-s};
+  --toggle-bg-color-checked-l: #{$color-one-mint-l};
+  --toggle-bg-color-checked: hsl(var(--toggle-bg-color-checked-h), var(--toggle-bg-color-checked-s), var(--toggle-bg-color-checked-l));
+
+  --one-checkbox-color-h: #{$color-one-mint-h};
+  --one-checkbox-color-s: #{$color-one-mint-s};
+  --one-checkbox-color-l: #{$color-one-mint-l};
+  --one-checkbox-color: hsl(var(--one-checkbox-color-h), var(--one-checkbox-color-s), var(--one-checkbox-color-l));
+
+  --one-tags-input-button-color-h: #{$color-one-blue-gray-h};
+  --one-tags-input-button-color-s: #{$color-one-blue-gray-s};
+  --one-tags-input-button-color-l: #{$color-one-blue-gray-l};
+  --one-tags-input-button-color: hsl(var(--one-tags-input-button-color-h), var(--one-tags-input-button-color-s), var(--one-tags-input-button-color-l));
+
 }

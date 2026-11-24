@@ -5,16 +5,28 @@ export default Component.extend({
   buttonTypes: Object.freeze([
     'default',
     'primary',
-    'info',
     'warning',
     'danger',
     'link',
   ]),
 
+  disabled: false,
+  isPending: false,
+  isAsync: true,
+
+  buttonGroupValue: 'first',
+
+  isBtnGroupSmall: false,
+
   actions: {
     clickAction() {
       console.log('Button clicked');
-      return new Promise((resolve) => setTimeout(resolve, 2000));
+      if (this.isAsync) {
+        return new Promise((resolve) => setTimeout(resolve, 2000));
+      }
+    },
+    toggleBtnGroupSmall(value) {
+      this.set('isBtnGroupSmall', value);
     },
   },
 });

@@ -101,7 +101,7 @@ $tags-input-input-padding-bottom: $tags-input-input-padding-top - $padding-xs-ho
     margin-left: 3px;
     font-weight: bold;
     font-size: 85%;
-    color: $color-one-default;
+    color: var(--one-tags-input-button-color);
 
     &:hover {
       color: $color-one-danger;
@@ -111,7 +111,7 @@ $tags-input-input-padding-bottom: $tags-input-input-padding-top - $padding-xs-ho
   .tag-creator-trigger {
     align-self: center;
     color: $color-one-white;
-    background-color: $color-one-default;
+    background-color: var(--one-tags-input-button-color);
     border-radius: 2px;
     line-height: 0.8;
     padding: $padding-xs-vertical;
@@ -119,7 +119,7 @@ $tags-input-input-padding-bottom: $tags-input-input-padding-top - $padding-xs-ho
     cursor: pointer;
 
     &:hover {
-      background-color: lighten($color-one-default, 10%);
+      background-color: lighten-custom(one-tags-input-button-color, 10%);
     }
 
     &.disabled {

@@ -12,3 +12,14 @@
 @import 'demo-components/one-tooltip';
 @import 'demo-components/infinite-scroll';
 @import 'demo-components/one-dropdown';
+
+.navigation-link.dummy-navigation-link {
+  text-decoration: none;
+}
+
+.dummy-navigation-link.active {
+  @include font-semibold;
+  &::after {
+    content: '  ▶';
+  }
+}

@@ -262,9 +262,6 @@ $first-table-column-padding-left: 16px;
     &.btn-primary {
       @include input-btn-variant(btn-primary-border-color);
     }
-    &.btn-info {
-      @include input-btn-variant(btn-info-border-color);
-    }
     &.btn-default {
       @include input-btn-variant(btn-default-border-color);
     }
@@ -568,13 +565,13 @@ $first-table-column-padding-left: 16px;
           color: $main-text-color-inactive;
         }
         &:hover {
-          border-bottom-color: lighten($color-one-default, 25);
+          border-bottom-color: var(--color-nav-tabs-hover);
         }
       }
     }
     li.active, .tab-bar-li.active {
       > a, .nav-link {
-        border-bottom-color: $color-one-default;
+        border-bottom-color: var(--color-nav-tabs);
         color: $main-text-color;
       }
     }

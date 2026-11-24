@@ -3,7 +3,7 @@
 <div class="details-content">
   {{#if urlProxy.content}}
     <a
-      class="dataset-name details-title clickable navy"
+      class="dataset-name details-title clickable navigation-link"
       href={{urlProxy.content}}
       target={{or context.linkTarget "_top"}}
     >
@@ -22,7 +22,7 @@
         {{#if rootFilePath}}
           {{#if rootFileUrlProxy.content}}
             <a
-              class="clickable navy"
+              class="clickable navigation-link"
               href={{rootFileUrlProxy.content}}
               target={{or context.linkTarget "_top"}}
             >
