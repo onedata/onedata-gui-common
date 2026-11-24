@@ -36,7 +36,7 @@ $radio-dot-size: $radio-size-base * 0.5;
 
     &:focus + .one-way-radio-control {
       @include box-shadow($control-box-shadow-focus);
-      border: 1px solid $input-border-focus;
+      border: 1px solid var(--input-border-focus);
     }
 
     &:checked + .one-way-radio-control:before {
@@ -71,7 +71,7 @@ $radio-dot-size: $radio-size-base * 0.5;
     height: $radio-dot-size;
     transform: translateY(-50%) translateX(-50%);
     transition: $control-focus-transition;
-    background-color: $brand-success;
+    background-color: var(--btn-primary-bg);
   }
 
   &.disabled .one-way-radio-control {

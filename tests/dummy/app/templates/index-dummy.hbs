@@ -1,4 +1,5 @@
 <LinkTo
+  class="navigation-link dummy-navigation-link"
   @route="index-dummy.readme"
 >Readme</LinkTo>
 <div class="row">
@@ -8,6 +9,7 @@
         {{#each model.components as |componentName|}}
           <li>
             <LinkTo
+              class="navigation-link dummy-navigation-link"
               @route="index-dummy.component"
               @model={{componentName}}
             >{{componentName}}</LinkTo>
