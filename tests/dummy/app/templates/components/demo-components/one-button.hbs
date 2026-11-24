@@ -1,4 +1,5 @@
 <OneWayToggle @checked={{disabled}} @update={{action (mut disabled)}} /> disabled
+<OneWayToggle @checked={{isAsync}} @update={{action (mut isAsync)}} /> async
 <OneWayToggle @checked={{isPending}} @update={{action (mut isPending)}} /> isPending
 
 {{#each (array undefined "sm" "lg") as |size|}}
@@ -17,3 +18,22 @@
 
   {{/each}}
 {{/each}}
+
+<h2>Button group</h2>
+<p>
+  <OneWayToggle
+    @checked={{this.isBtnGroupSmall}}
+    @update={{action "toggleBtnGroupSmall"}}
+  />
+  small
+</p>
+<BsButtonGroup
+  @type="radio"
+  @value={{this.buttonGroupValue}}
+  @onChange={{action (mut this.buttonGroupValue)}}
+  @size={{if this.isBtnGroupSmall "sm" undefined}}
+  as |bg|
+>
+  <bg.button @type="default" @value="first">First</bg.button>
+  <bg.button @type="default" @value="second">Second</bg.button>
+</BsButtonGroup>

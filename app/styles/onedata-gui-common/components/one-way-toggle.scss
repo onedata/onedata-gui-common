@@ -30,6 +30,35 @@ $toggle-icon-size: 1.24em;
   }
 }
 
+@mixin toggle-color-custom($base-color) {
+  $thumb-color: darken-custom($base-color, 10%);
+
+  .one-way-toggle-track {
+    background-color: var(--#{$base-color});
+  }
+
+  .one-way-toggle-thumb .thumb-icon {
+    color: $thumb-color;
+  }
+
+  &.disabled {
+    .one-way-toggle-track {
+      background-color: hsl(
+        var(--#{$base-color}-h),
+        calc(var(--#{$base-color}-s) - $toggle-disabled-desaturation),
+        var(--#{$base-color}-l)
+      );
+    }
+    .one-way-toggle-thumb .thumb-icon {
+      color: hsl(
+        var(--#{$thumb-color}-h),
+        calc(var(--#{$thumb-color}-s) - $toggle-disabled-desaturation),
+        var(--#{$thumb-color}-l)
+      );
+    }
+  }
+}
+
 .one-way-toggle {
   position: relative;
   display: inline-flex;
@@ -60,7 +89,7 @@ $toggle-icon-size: 1.24em;
 
     &:focus + * .one-way-toggle-thumb {
       @include box-shadow($control-box-shadow-focus);
-      border: 1px solid $input-border-focus;
+      border: 1px solid var(--input-border-focus);
     }
   }
 
@@ -70,7 +99,7 @@ $toggle-icon-size: 1.24em;
   }
 
   &.checked {
-    @include toggle-color($toggle-bg-color-checked);
+    @include toggle-color-custom(toggle-bg-color-checked);
 
     .one-way-toggle-thumb {
       transform: translateX(#{$toggle-slide-space});

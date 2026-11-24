@@ -118,6 +118,7 @@ label {
   @include box-shadow($control-box-shadow);
   &:focus {
     @include box-shadow($control-box-shadow-focus);
+    border-color: var(--input-border-focus);
   }
   &[disabled] {
     @include box-shadow(none);
@@ -143,12 +144,15 @@ label {
   }
 }
 .btn {
-  border-width: 2px;
+  border-width: var(--btn-border-width);
   position: relative;
   padding: $padding-base-vertical $padding-base-horizontal * 2;
   @include font-semibold();
   &.btn-sm {
     @include btn-sm;
+  }
+  &.btn-default {
+    @include button-variant($btn-default-color, btn-default-bg, btn-default-border-color);
   }
   // special style for btn-primary, as it is "filled"
   &.btn-primary {
@@ -239,7 +243,9 @@ label {
     }
   }
   .btn {
-    @include box-shadow(none);
+    &:not(:focus-visible):not(:active) {
+      @include box-shadow(none);
+    }
     border-color: $color-one-default;
     border-width: 1px;
     & + .btn {
@@ -250,8 +256,6 @@ label {
         background-color: $color-one-white;
         color: $main-text-color;
         border-color: $main-border-color;
-        &:focus,
-        &.focus,
         &:hover,
         &:active {
           background-color: lighten($color-one-default, 50%);
@@ -259,8 +263,6 @@ label {
       }
       &.active {
         background-color: $color-one-default;
-        &:focus,
-        &.focus,
         &:hover,
         &:active {
           background-color: darken($color-one-default, 7%);

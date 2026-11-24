@@ -10,7 +10,7 @@ $one-checkbox-size: 16px;
   background-color: $color-one-white;
 
   &.checked {
-    border: 1px solid $color-one-mint;
+    border: 1px solid var(--one-checkbox-color);
     &::after {
       @include oneicon-content('checked');
       font-family: 'oneicons';
@@ -22,7 +22,7 @@ $one-checkbox-size: 16px;
       margin-left: -1px;
       margin-top: -1px;
       line-height: $one-checkbox-size;
-      color: $color-one-mint;
+      color: var(--one-checkbox-color);
       font-size: $one-checkbox-size;
       text-align: center;
     }

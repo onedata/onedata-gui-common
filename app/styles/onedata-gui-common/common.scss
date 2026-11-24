@@ -455,41 +455,55 @@ a, [href] {
 
 a,
 .link {
-  color: $color-one-mint;
+  color: var(--action-link-color);
+  &:hover {
+    color: var(--action-link-hover-color);
+  }
+
+  // Use this class when action or navigation link styles are not matching the rest of
+  // layout.
+  &.text-colored-link {
+    color: $main-text-color;
+    text-decoration: underline;
+    &:hover {
+      color: var(--action-link-hover-color);
+    }
+  }
+
+  // Use this class for links to other views and external URLs. Sometimes it is used also
+  // for actions for historical reasons, but please avoid using for actions it in new
+  // code.
+  &.navigation-link {
+    color: var(--navigation-link-color);
+    text-decoration: underline;
+    &:hover {
+      color: var(--navigation-link-hover-color);
+    }
+    &.with-icon {
+      text-decoration: none;
+      * {
+        text-decoration: underline;
+      }
+      .one-icon {
+        text-decoration: none;
+      }
+    }
+  }
+
+  // A special class, making a link look like text and disables pointer interaction.
   &.fake-text {
     color: $main-text-color;
     text-decoration: none;
     cursor: default;
     pointer-events: none;
   }
-  &:hover {
-    color: darken($color-one-mint, 20%);
-  }
-  &.black {
-    color: $main-text-color;
-    text-decoration: underline;
-    &:hover {
-      color: darken($color-one-mint, 20%);
-    }
-  }
-  &.azure {
-    color: $color-one-azure;
-    &:hover {
-      color: darken($color-one-azure, 20%);
-    }
-  }
-  &.navy {
-    color: hsl(220deg 40% 50%);
-    &:hover {
-      color: hsl(220deg 40% 30%);
-    }
-  }
-
-  // Note: use only one underline class at once: underlined or text-underlined
 
   // Underline that works for the whole line, no matter if it is text or icon
   // it has a major drawback: only a single line is underlined.
   &.underlined {
+    &.navigation-link {
+      text-decoration: none;
+    }
     position: relative;
     &::after {
       content: '';
@@ -500,10 +514,6 @@ a,
       border-bottom: 1px solid;
       opacity: 0.8;
     }
-  }
-  // Regular underline that works only for regular text, but it underlines multiple lines.
-  &.text-underlined {
-    text-decoration: underline;
   }
 }
 

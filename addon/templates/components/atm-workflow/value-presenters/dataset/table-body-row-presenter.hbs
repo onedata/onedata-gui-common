@@ -4,7 +4,7 @@
     <OneIcon class={{concat-classes "dataset-icon" iconClass}} @icon={{icon}} />
     {{#if urlProxy.content}}
       <a
-        class="dataset-name details-title clickable navy"
+        class="dataset-name details-title clickable navigation-link"
         href={{urlProxy.content}}
         target={{or context.linkTarget "_top"}}
       >
@@ -22,7 +22,7 @@
     {{#if rootFilePath}}
       {{#if rootFileUrlProxy.content}}
         <a
-          class="clickable navy value-container"
+          class="clickable navigation-link value-container"
           href={{rootFileUrlProxy.content}}
           target={{or context.linkTarget "_top"}}
         >
