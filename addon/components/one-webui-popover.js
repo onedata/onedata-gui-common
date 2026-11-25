@@ -227,12 +227,15 @@ export default Component.extend({
     this.set('$triggerElement', $triggerElement);
 
     const isInModal = Boolean(element.closest('.modal'));
+    const isInSidenav = Boolean(element.closest('.one-sidenav'));
     $triggerElement.webuiPopover({
       url: `#${elementId}`,
       animation,
       trigger: popoverTrigger,
       placement: this.getPlacement(),
-      style: (popoverStyle || '') + (isInModal ? ' over-modals' : ''),
+      style: (popoverStyle || '') +
+        (isInModal ? ' over-modals' : '') +
+        (isInSidenav ? ' in-sidenav' : ''),
       padding,
       container: globals.document.querySelector('.ember-application'),
       multi,
