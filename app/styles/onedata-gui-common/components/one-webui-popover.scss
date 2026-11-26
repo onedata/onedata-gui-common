@@ -107,6 +107,10 @@ $webui-popover-offset: 4px;
     z-index: $zindex-popover-over-modals;
   }
 
+  &.in-sidenav {
+    z-index: $zindex-layer-2-min + 1;
+  }
+
   .webui-popover-content {
     padding: $padding-base-vertical;
     overflow: initial;
