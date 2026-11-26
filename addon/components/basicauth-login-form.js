@@ -101,8 +101,9 @@ export default Component.extend(I18n, {
   isSignInButtonDisabled: computed(
     'username',
     'password',
+    'passphraseMode',
     function isSignInButtonDisabled() {
-      return !this.username || !this.password;
+      return (!this.passphraseMode && !this.username) || !this.password;
     }
   ),
 
