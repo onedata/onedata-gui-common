@@ -31,6 +31,7 @@
       type="text"
       class="clipboard-input form-control {{inputClass}} {{if size (concat "input-" size)}}"
       value={{value}}
+      tabindex={{inputTabindex}}
       readonly
     >
     {{#if enableValueTip}}
@@ -39,7 +40,7 @@
   </span>
 {{/if}}
 {{#if isHiddenInputRendered}}
-  <input class="hidden-clipboard-source" value={{if rawValue rawValue value}} readonly>
+  <input class="hidden-clipboard-source" value={{if rawValue rawValue value}} tabindex={{inputTabindex}} readonly>
 {{/if}}
 <OneCopyButton
   class={{concat-classes "clipboard-btn" clipboardBtnClass}}
